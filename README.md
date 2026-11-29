@@ -24,7 +24,7 @@ install.ps1
 
 
 
-### ensuite éxécuter cette commande	###	Import-Module LogRapport -Force -Verbose     ###
+## ensuite éxécuter cette commande	###	Import-Module LogRapport -Force -Verbose     ###
 
 
 
